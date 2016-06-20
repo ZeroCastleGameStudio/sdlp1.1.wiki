@@ -5,7 +5,7 @@
 掌握基本的C++开发知识
 
 ## 开发环境
-请使用至少支持C++11标准的编译环境。核心开发组推荐使用Visual Studio 2015。
+请使用至少支持C++14标准的编译环境。核心开发组推荐使用Visual Studio 2015。
 
 ## 第一次运行
 1. 从[项目首页](https://github.com/ZeroCastleGameStudio/sdlp1.1)下载最新版本的代码，或者使用以下git命令clone版本库到本地：
